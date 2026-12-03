@@ -62,4 +62,6 @@ if (!is_dir($pastaFotos)) {
 }
 
 date_default_timezone_set('America/Sao_Paulo');
+include __DIR__ . '/atualizacao.php';
+include __DIR__ . '/exemplos.php';
 ?>
