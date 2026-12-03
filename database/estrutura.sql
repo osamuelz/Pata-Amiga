@@ -3,7 +3,9 @@ CREATE TABLE IF NOT EXISTS usuarios (
     nome TEXT NOT NULL,
     email TEXT NOT NULL UNIQUE COLLATE NOCASE,
     senha TEXT NOT NULL,
-    tipo_perfil TEXT NOT NULL DEFAULT 'atendente'
+    tipo_perfil TEXT NOT NULL DEFAULT 'atendente',
+    principal INTEGER NOT NULL DEFAULT 0 CHECK(principal IN (0, 1)),
+    tutor_id INTEGER UNIQUE REFERENCES tutores(id) ON DELETE CASCADE
 );
 CREATE TABLE IF NOT EXISTS tutores (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
