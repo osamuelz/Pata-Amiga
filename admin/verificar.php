@@ -8,7 +8,7 @@ if (empty($_SESSION['usuario_id'])) {
 }
 
 // Buscamos o usuário novamente para conferir se a conta ainda existe.
-$sql = $pdo->prepare('SELECT id, nome, tipo_perfil FROM usuarios WHERE id = ?');
+$sql = $pdo->prepare('SELECT id, nome, tipo_perfil, principal, tutor_id FROM usuarios WHERE id = ?');
 $sql->execute(array($_SESSION['usuario_id']));
 $usuario = $sql->fetch();
 if (!$usuario) {
@@ -16,4 +16,5 @@ if (!$usuario) {
     header('Location: login.php');
     exit;
 }
+$administradorPrincipal = (bool) $usuario['principal'];
 ?>

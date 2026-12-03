@@ -1,7 +1,8 @@
 <?php
 include __DIR__ . '/verificar.php';
-if ($usuario['tipo_perfil'] != 'admin') {
-    exit('Acesso restrito ao administrador.');
+if (!$administradorPrincipal) {
+    http_response_code(403);
+    exit('Acesso restrito ao administrador principal.');
 }
 $titulo = 'Usuários';
 $erro = '';
@@ -21,6 +22,10 @@ if (isset($_GET['id'])) {
         header('Location: usuarios.php');
         exit;
     }
+    if ($registro['tutor_id'] !== null) {
+        header('Location: tutores.php?id=' . $registro['tutor_id']);
+        exit;
+    }
     $nome = $registro['nome'];
     $email = $registro['email'];
     $tipo_perfil = $registro['tipo_perfil'];
@@ -34,7 +39,13 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 header('Location: usuarios.php');
                 exit;
             }
-            $sql = $pdo->prepare('DELETE FROM usuarios WHERE id = ?');
+            $sql = $pdo->prepare('SELECT tutor_id FROM usuarios WHERE id = ?');
+            $sql->execute(array(campo('excluir')));
+            $alvo = $sql->fetch();
+            if ($alvo && $alvo['tutor_id'] !== null) {
+                throw new Exception('Exclua o cadastro e seu acesso pela página Tutores.');
+            }
+            $sql = $pdo->prepare('DELETE FROM usuarios WHERE id = ? AND principal = 0');
             $sql->execute(array(campo('excluir')));
             header('Location: usuarios.php');
             exit;
@@ -80,13 +91,13 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     }
 }
 
-$registros = $pdo->query('SELECT id, nome, email, tipo_perfil FROM usuarios ORDER BY nome');
+$registros = $pdo->query('SELECT id, nome, email, tipo_perfil, principal, tutor_id FROM usuarios ORDER BY nome');
 // 4. A parte abaixo mostra o formulário e a lista.
 include __DIR__ . '/cabecalho.php';
 ?>
 <section class="caixa">
     <h2>Cadastro da equipe</h2>
-    <p>Administradores gerenciam usuários. Atendentes usam os demais módulos.</p>
+    <p>Somente o administrador principal gerencia usuários. Tutores acessam os módulos do painel e têm o login configurado em Tutores.</p>
     <?php if ($erro != '') { ?>
     <p class="erro"><?php echo texto($erro); ?></p>
     <?php } ?>
@@ -124,10 +135,10 @@ include __DIR__ . '/cabecalho.php';
                 <tr>
                     <td><?php echo texto($item['nome']); ?></td>
                     <td><?php echo texto($item['email']); ?></td>
-                    <td><?php echo texto($item['tipo_perfil']); ?></td>
+                    <td><?php echo $item['principal'] ? 'Administrador principal' : ($item['tutor_id'] !== null ? 'Tutor' : texto($item['tipo_perfil'])); ?></td>
                     <td class="acoes">
-                        <a href="usuarios.php?id=<?php echo $item['id']; ?>">Editar</a>
-                        <?php if ($item['id'] != $usuario['id']) { ?>
+                        <a href="<?php echo $item['tutor_id'] !== null ? 'tutores.php?id=' . $item['tutor_id'] : 'usuarios.php?id=' . $item['id']; ?>">Editar</a>
+                        <?php if ($item['id'] != $usuario['id'] && $item['tutor_id'] === null) { ?>
                         <form method="post">
         <input type="hidden" name="formulario" value="<?php echo $_SESSION['formulario']; ?>">
         <button name="excluir" value="<?php echo $item['id']; ?>">Excluir</button></form>

@@ -33,7 +33,7 @@
             <a href="financeiro.php">Financeiro</a>
             <a href="estoque.php">Medicamentos</a>
             <a href="painel.php#mensagens">Mensagens</a>
-            <?php if ($usuario['tipo_perfil'] == 'admin') { ?>
+            <?php if ($administradorPrincipal) { ?>
             <a href="usuarios.php">Usuários</a>
             <?php } ?>
         </nav>
