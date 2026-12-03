@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2050" height="3700" viewBox="0 0 2050 3700"><rect width="2050" height="3700" fill="#eef0f3"/>
+<rect x="30" y="60" width="1440" height="3350" rx="7" fill="#fff" stroke="#b2b8c0"/>
+<text x="45" y="40" font-family="Arial,sans-serif" font-size="26" fill="#404854">LANDING PAGE — DESKTOP</text>
+<rect x="1540" y="60" width="390" height="3550" rx="7" fill="#fff" stroke="#b2b8c0"/>
+<text x="1545" y="40" font-family="Arial,sans-serif" font-size="24" fill="#404854">CELULAR</text>
+<g id="secao-0">
+<rect x="50" y="80" width="1400" height="110" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="80" y="122" font-family="Arial,sans-serif" font-size="25" fill="#404854">Header: logotipo, menu e contato</text>
+</g>
+<rect x="1555" y="80" width="360" height="110" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="1570" y="115" font-family="Arial,sans-serif" font-size="18" fill="#404854">Header</text>
+<rect x="1575" y="140" width="320" height="30" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1590" y="175" font-family="Arial,sans-serif" font-size="17" fill="#404854">Conteúdo em uma coluna</text>
+<g id="secao-1">
+<rect x="50" y="205" width="1400" height="425" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="80" y="247" font-family="Arial,sans-serif" font-size="25" fill="#404854">Banner: apresentação e cachorro</text>
+<rect x="85" y="285" width="620" height="250" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="110" y="350" font-family="Arial,sans-serif" font-size="28" fill="#404854">Título, descrição e botões</text>
+<rect x="805" y="270" width="540" height="325" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="885" y="440" font-family="Arial,sans-serif" font-size="27" fill="#404854">Imagem do cachorro</text>
+</g>
+<rect x="1555" y="205" width="360" height="435" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="1570" y="240" font-family="Arial,sans-serif" font-size="18" fill="#404854">Banner</text>
+<rect x="1575" y="265" width="320" height="355" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1590" y="300" font-family="Arial,sans-serif" font-size="17" fill="#404854">Conteúdo em uma coluna</text>
+<g id="secao-2">
+<rect x="50" y="645" width="1400" height="465" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="80" y="687" font-family="Arial,sans-serif" font-size="25" fill="#404854">Sobre: história, missão, visão e valores</text>
+<rect x="85" y="730" width="415" height="350" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="105" y="780" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 1</text>
+<rect x="535" y="730" width="415" height="350" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="555" y="780" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 2</text>
+<rect x="985" y="730" width="415" height="350" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1005" y="780" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 3</text>
+</g>
+<rect x="1555" y="655" width="360" height="435" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="1570" y="690" font-family="Arial,sans-serif" font-size="18" fill="#404854">Sobre</text>
+<rect x="1575" y="715" width="320" height="355" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1590" y="750" font-family="Arial,sans-serif" font-size="17" fill="#404854">Conteúdo em uma coluna</text>
+<g id="secao-3">
+<rect x="50" y="1125" width="1400" height="375" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="80" y="1167" font-family="Arial,sans-serif" font-size="25" fill="#404854">Serviços: três cartões</text>
+<rect x="85" y="1210" width="415" height="260" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="105" y="1260" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 1</text>
+<rect x="535" y="1210" width="415" height="260" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="555" y="1260" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 2</text>
+<rect x="985" y="1210" width="415" height="260" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1005" y="1260" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 3</text>
+</g>
+<rect x="1555" y="1105" width="360" height="415" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="1570" y="1140" font-family="Arial,sans-serif" font-size="18" fill="#404854">Serviços</text>
+<rect x="1575" y="1165" width="320" height="335" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1590" y="1200" font-family="Arial,sans-serif" font-size="17" fill="#404854">Conteúdo em uma coluna</text>
+<g id="secao-4">
+<rect x="50" y="1515" width="1400" height="335" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="80" y="1557" font-family="Arial,sans-serif" font-size="25" fill="#404854">Galeria: consultório e animais</text>
+<rect x="85" y="1600" width="415" height="220" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="105" y="1650" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 1</text>
+<rect x="535" y="1600" width="415" height="220" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="555" y="1650" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 2</text>
+<rect x="985" y="1600" width="415" height="220" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1005" y="1650" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 3</text>
+</g>
+<rect x="1555" y="1535" width="360" height="375" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="1570" y="1570" font-family="Arial,sans-serif" font-size="18" fill="#404854">Galeria</text>
+<rect x="1575" y="1595" width="320" height="295" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1590" y="1630" font-family="Arial,sans-serif" font-size="17" fill="#404854">Conteúdo em uma coluna</text>
+<g id="secao-5">
+<rect x="50" y="1865" width="1400" height="335" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="80" y="1907" font-family="Arial,sans-serif" font-size="25" fill="#404854">Produtos: rações, acessórios e higiene</text>
+<rect x="85" y="1950" width="415" height="220" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="105" y="2000" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 1</text>
+<rect x="535" y="1950" width="415" height="220" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="555" y="2000" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 2</text>
+<rect x="985" y="1950" width="415" height="220" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1005" y="2000" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 3</text>
+</g>
+<rect x="1555" y="1925" width="360" height="375" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="1570" y="1960" font-family="Arial,sans-serif" font-size="18" fill="#404854">Produtos</text>
+<rect x="1575" y="1985" width="320" height="295" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1590" y="2020" font-family="Arial,sans-serif" font-size="17" fill="#404854">Conteúdo em uma coluna</text>
+<g id="secao-6">
+<rect x="50" y="2215" width="1400" height="285" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="80" y="2257" font-family="Arial,sans-serif" font-size="25" fill="#404854">Depoimentos fictícios</text>
+<rect x="85" y="2300" width="415" height="170" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="105" y="2350" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 1</text>
+<rect x="535" y="2300" width="415" height="170" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="555" y="2350" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 2</text>
+<rect x="985" y="2300" width="415" height="170" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1005" y="2350" font-family="Arial,sans-serif" font-size="20" fill="#404854">Bloco editável 3</text>
+</g>
+<rect x="1555" y="2315" width="360" height="305" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="1570" y="2350" font-family="Arial,sans-serif" font-size="18" fill="#404854">Depoimentos fictícios</text>
+<rect x="1575" y="2375" width="320" height="225" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1590" y="2410" font-family="Arial,sans-serif" font-size="17" fill="#404854">Conteúdo em uma coluna</text>
+<g id="secao-7">
+<rect x="50" y="2515" width="1400" height="455" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="80" y="2557" font-family="Arial,sans-serif" font-size="25" fill="#404854">Contato: dados e formulário</text>
+<rect x="85" y="2600" width="620" height="320" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="110" y="2655" font-family="Arial,sans-serif" font-size="24" fill="#404854">Endereço e canais de contato</text>
+<rect x="805" y="2600" width="540" height="43" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<rect x="805" y="2660" width="540" height="43" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<rect x="805" y="2720" width="540" height="43" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<rect x="805" y="2780" width="540" height="43" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<rect x="805" y="2840" width="540" height="43" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+</g>
+<rect x="1555" y="2635" width="360" height="435" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="1570" y="2670" font-family="Arial,sans-serif" font-size="18" fill="#404854">Contato</text>
+<rect x="1575" y="2695" width="320" height="355" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1590" y="2730" font-family="Arial,sans-serif" font-size="17" fill="#404854">Conteúdo em uma coluna</text>
+<g id="secao-8">
+<rect x="50" y="2985" width="1400" height="165" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="80" y="3027" font-family="Arial,sans-serif" font-size="25" fill="#404854">Rodapé: informações e sistema</text>
+</g>
+<rect x="1555" y="3085" width="360" height="135" rx="7" fill="#f5f6f7" stroke="#b2b8c0"/>
+<text x="1570" y="3120" font-family="Arial,sans-serif" font-size="18" fill="#404854">Rodapé</text>
+<rect x="1575" y="3145" width="320" height="55" rx="7" fill="#e8ebef" stroke="#b2b8c0"/>
+<text x="1590" y="3180" font-family="Arial,sans-serif" font-size="17" fill="#404854">Conteúdo em uma coluna</text>
+</svg>
