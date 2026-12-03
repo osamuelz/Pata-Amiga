@@ -1,0 +1,8 @@
+Options -Indexes
+DirectoryIndex index.php painel.php
+<FilesMatch "(?i)\.(sqlite|sqlite3|db|sql|txt|md|bat|log|yaml|yml|sh)$">
+    Require all denied
+</FilesMatch>
+<Files "Dockerfile">
+    Require all denied
+</Files>

@@ -1,0 +1,9 @@
+# Dados de execução não devem ser publicados no GitHub.
+database/*.sqlite*
+database/*.db
+database/fotos/
+uploads/*
+!uploads/.htaccess
+*.log
+.env
+.DS_Store
