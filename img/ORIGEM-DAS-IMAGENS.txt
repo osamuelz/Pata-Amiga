@@ -1,0 +1,22 @@
+golden-hero.png: criado com a ferramenta integrada Imagegen para este projeto.
+Prompt final: Use case: photorealistic-natural. Asset type: website hero cutout
+for a Brazilian pet care brand named Pata Amiga. A beautiful happy adult golden
+retriever sitting upright facing the camera, friendly relaxed mouth slightly
+open, warm honey colored realistic fluffy fur, complete ears, chest and front
+paws in frame. Professional natural soft studio portrait lighting. Isolated
+dog on genuinely transparent background, no floor, no props, no typography,
+no collar, no watermark. Vertical portrait composition, dog fills most of
+frame, clean silhouette with delicate individual fur edges. This image will
+sit over a blue organic shape in a white and soft blue pet daycare website.
+
+amigo.jpg: foto ilustrativa, Unsplash.
+Arquivo: https://images.unsplash.com/photo-1552053831-71594a27632d
+
+companhia.jpg: foto ilustrativa, Unsplash.
+Arquivo: https://images.unsplash.com/photo-1517849845537-4d257902454a
+
+As fotos são ilustrativas e não representam clientes ou o espaço da empresa.
+favicon.svg e ícones: formas vetoriais simples criadas no código do projeto.
+
+clinica.png: criada com Imagegen. Imagem ilustrativa de clínica fictícia.
+Prompt: Photorealistic editorial interior photograph of a small welcoming fictional veterinary clinic in Cajamar, Brazil, for a student website named Pata Amiga. Airy clean consultation room with white walls and subtle soft blue accents, examination table, a simple desk, veterinary stethoscope, neat cabinets, natural daylight from window, a green plant. No people, no animals, no labels, no typography, no watermark. Wide landscape 3:2 composition. Realistic accessible neighborhood clinic, calm caring atmosphere. This is an illustrative photo of a fictional clinic, not a real location.
