@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1120" viewBox="0 0 1120 1120"><rect width="1120" height="1120" fill="#f0f8fc"/><g stroke="#477bab" stroke-width="3" fill="none"><path d="M340 130H390M540 230V310M890 230V395H690M190 230V395H390M540 500V650H340M540 500V650H740M340 940H390"/></g>
+<g><rect x="40" y="50" width="300" height="190" rx="10" fill="white" stroke="#8cb6d1"/><rect x="40" y="50" width="300" height="45" rx="10" fill="#477bab"/><text x="55" y="79" font-family="Arial" font-size="18" fill="white">TUTORES</text>
+<text x="55" y="123" font-family="Arial" font-size="14" fill="#293f50">id (PK)</text>
+<text x="55" y="148" font-family="Arial" font-size="14" fill="#293f50">nome, cpf, telefone</text>
+<text x="55" y="173" font-family="Arial" font-size="14" fill="#293f50">email, endereco, data_cadastro</text>
+</g>
+<g><rect x="390" y="50" width="300" height="190" rx="10" fill="white" stroke="#8cb6d1"/><rect x="390" y="50" width="300" height="45" rx="10" fill="#477bab"/><text x="405" y="79" font-family="Arial" font-size="18" fill="white">PETS</text>
+<text x="405" y="123" font-family="Arial" font-size="14" fill="#293f50">id (PK), tutor_id (FK)</text>
+<text x="405" y="148" font-family="Arial" font-size="14" fill="#293f50">nome, especie, raca, sexo</text>
+<text x="405" y="173" font-family="Arial" font-size="14" fill="#293f50">nascimento, peso, cor</text>
+<text x="405" y="198" font-family="Arial" font-size="14" fill="#293f50">observacoes</text>
+</g>
+<g><rect x="740" y="50" width="300" height="190" rx="10" fill="white" stroke="#8cb6d1"/><rect x="740" y="50" width="300" height="45" rx="10" fill="#477bab"/><text x="755" y="79" font-family="Arial" font-size="18" fill="white">VETERINÁRIOS</text>
+<text x="755" y="123" font-family="Arial" font-size="14" fill="#293f50">id (PK), nome, crmv</text>
+<text x="755" y="148" font-family="Arial" font-size="14" fill="#293f50">especialidade, telefone</text>
+<text x="755" y="173" font-family="Arial" font-size="14" fill="#293f50">email, situacao</text>
+</g>
+<g><rect x="390" y="310" width="300" height="190" rx="10" fill="white" stroke="#8cb6d1"/><rect x="390" y="310" width="300" height="45" rx="10" fill="#477bab"/><text x="405" y="339" font-family="Arial" font-size="18" fill="white">CONSULTAS</text>
+<text x="405" y="383" font-family="Arial" font-size="14" fill="#293f50">id (PK), tutor_id (FK)</text>
+<text x="405" y="408" font-family="Arial" font-size="14" fill="#293f50">pet_id (FK), veterinario_id (FK)</text>
+<text x="405" y="433" font-family="Arial" font-size="14" fill="#293f50">data_consulta, motivo</text>
+<text x="405" y="458" font-family="Arial" font-size="14" fill="#293f50">observacoes, status</text>
+</g>
+<g><rect x="40" y="570" width="300" height="190" rx="10" fill="white" stroke="#8cb6d1"/><rect x="40" y="570" width="300" height="45" rx="10" fill="#477bab"/><text x="55" y="599" font-family="Arial" font-size="18" fill="white">PRONTUÁRIOS</text>
+<text x="55" y="643" font-family="Arial" font-size="14" fill="#293f50">id (PK), consulta_id (FK)</text>
+<text x="55" y="668" font-family="Arial" font-size="14" fill="#293f50">diagnostico, medicamentos</text>
+<text x="55" y="693" font-family="Arial" font-size="14" fill="#293f50">observacoes, data_registro</text>
+</g>
+<g><rect x="740" y="570" width="300" height="190" rx="10" fill="white" stroke="#8cb6d1"/><rect x="740" y="570" width="300" height="45" rx="10" fill="#477bab"/><text x="755" y="599" font-family="Arial" font-size="18" fill="white">FINANCEIRO</text>
+<text x="755" y="643" font-family="Arial" font-size="14" fill="#293f50">id (PK), consulta_id (FK, opcional)</text>
+<text x="755" y="668" font-family="Arial" font-size="14" fill="#293f50">tipo, descricao, valor</text>
+<text x="755" y="693" font-family="Arial" font-size="14" fill="#293f50">data_lancamento, situacao</text>
+</g>
+<g><rect x="40" y="850" width="300" height="190" rx="10" fill="white" stroke="#8cb6d1"/><rect x="40" y="850" width="300" height="45" rx="10" fill="#477bab"/><text x="55" y="879" font-family="Arial" font-size="18" fill="white">MEDICAMENTOS</text>
+<text x="55" y="923" font-family="Arial" font-size="14" fill="#293f50">id (PK), nome, unidade</text>
+<text x="55" y="948" font-family="Arial" font-size="14" fill="#293f50">quantidade, estoque_minimo</text>
+</g>
+<g><rect x="390" y="850" width="300" height="190" rx="10" fill="white" stroke="#8cb6d1"/><rect x="390" y="850" width="300" height="45" rx="10" fill="#477bab"/><text x="405" y="879" font-family="Arial" font-size="18" fill="white">MOVIMENTAÇÕES</text>
+<text x="405" y="923" font-family="Arial" font-size="14" fill="#293f50">id (PK), medicamento_id (FK)</text>
+<text x="405" y="948" font-family="Arial" font-size="14" fill="#293f50">tipo, quantidade, motivo</text>
+<text x="405" y="973" font-family="Arial" font-size="14" fill="#293f50">data_registro</text>
+</g>
+<g><rect x="740" y="850" width="300" height="190" rx="10" fill="white" stroke="#8cb6d1"/><rect x="740" y="850" width="300" height="45" rx="10" fill="#477bab"/><text x="755" y="879" font-family="Arial" font-size="18" fill="white">USUÁRIOS / MENSAGENS</text>
+<text x="755" y="923" font-family="Arial" font-size="14" fill="#293f50">Usuários: acesso à equipe</text>
+<text x="755" y="948" font-family="Arial" font-size="14" fill="#293f50">Mensagens: contatos do site</text>
+<text x="755" y="973" font-family="Arial" font-size="14" fill="#293f50">Tabelas independentes</text>
+</g>
+<text x="40" y="1090" font-family="Arial" font-size="16" fill="#477bab">Pata Amiga · PK: chave primária · FK: chave estrangeira · Consulte estrutura.sql para o modelo completo.</text></svg>
