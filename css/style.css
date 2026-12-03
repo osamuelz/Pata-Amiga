@@ -1,0 +1,1002 @@
+/* PATA AMIGA â€” CSS simples, dividido em partes. */
+/* 1. AparÃªncia geral e elementos usados em todas as pÃ¡ginas. */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    /* Mantém o tema claro mesmo quando o sistema prefere o escuro. */
+    color-scheme: only light;
+    background: #ffffff;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #293f50;
+    background: white;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: #326b96;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 54px;
+    letter-spacing: -2px;
+}
+
+h2 {
+    font-size: 36px;
+    letter-spacing: -1px;
+    margin-bottom: 22px;
+}
+
+h3 {
+    font-size: 23px;
+}
+
+p {
+    margin-top: 0;
+    color: #617380;
+}
+
+button, input, select, textarea {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbdde9;
+    border-radius: 6px;
+    background: white;
+    color: #293f50;
+    margin: 6px 0 18px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #65acd5;
+    outline-offset: 2px;
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 3px solid #65acd5;
+    outline-offset: 4px;
+}
+
+form {
+    max-width: 740px;
+}
+
+figure, blockquote {
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: auto;
+}
+
+.linha {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.grade-dois {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.grade-tres {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+}
+
+.grade-quatro {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 13px 22px;
+    border: 1px solid #477bab;
+    border-radius: 7px;
+    background: #477bab;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.botao:hover {
+    background: #285577;
+    color: white;
+    text-decoration: none;
+}
+
+.contorno {
+    color: #477bab;
+    background: transparent;
+}
+
+.contorno:hover {
+    background: #e5f2fa;
+    color: #285577;
+}
+
+.perigo {
+    background: #a1433e;
+    border-color: #a1433e;
+}
+
+.botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #477bab;
+    font-weight: bold;
+    font-size: 27px;
+    line-height: 1;
+    white-space: nowrap;
+    letter-spacing: -1px;
+}
+
+.marca:hover {
+    text-decoration: none;
+}
+
+.marca img {
+    width: 43px;
+    height: 43px;
+    margin-right: 5px;
+}
+
+.marca span {
+    color: #49abe0;
+}
+
+.ajuda {
+    font-size: 14px;
+    color: #657580;
+}
+
+.aviso {
+    padding: 13px 17px;
+    color: #236143;
+    background: #e6f5ec;
+    border: 1px solid #aed5bd;
+    border-radius: 7px;
+}
+
+.erro {
+    padding: 13px 17px;
+    color: #8d3430;
+    background: #fff0ef;
+    border: 1px solid #e8bab7;
+    border-radius: 7px;
+}
+
+.texto-longo {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* 2. CabeÃ§alho e banner principal. */
+.barra-topo {
+    padding: 8px 0;
+    background: #477bab;
+    color: white;
+    font-size: 12px;
+}
+
+.cabecalho {
+    background: white;
+    border-bottom: 1px solid #e9f0f5;
+}
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 30px 0;
+}
+
+.navegacao nav {
+    display: flex;
+    gap: 22px;
+    font-size: 14px;
+}
+
+.navegacao nav a {
+    color: #293f50;
+}
+
+.hero {
+    overflow: hidden;
+}
+
+.hero .grade-dois {
+    gap: 15px;
+    min-height: 590px;
+}
+
+.hero-texto {
+    padding: 48px 0;
+}
+
+.hero h1 {
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #477bab;
+}
+
+.hero-texto > p {
+    max-width: 470px;
+}
+
+.etiqueta {
+    display: inline-block;
+    border-radius: 30px;
+    padding: 7px 13px;
+    background: #f0f8fc;
+    color: #477bab;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.nota {
+    margin-top: 25px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.hero-imagem {
+    position: relative;
+    height: 590px;
+    align-self: stretch;
+}
+
+.forma-azul {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -40px;
+    height: 385px;
+    background: #477bab;
+    border-radius: 50% 45% 0 40%;
+    transform: rotate(-7deg);
+}
+
+.cachorro-capa {
+    position: relative;
+    height: 560px;
+    width: 100%;
+    object-fit: contain;
+    object-position: bottom;
+    margin-top: 30px;
+}
+
+.pata-decorativa {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    width: 65px;
+    opacity: 0.12;
+    transform: rotate(15deg);
+}
+
+.selo {
+    position: absolute;
+    bottom: 38px;
+    right: 0;
+    padding: 15px 20px;
+    background: white;
+    border-radius: 10px;
+    font-size: 12px;
+    box-shadow: 0 6px 30px #28557714;
+}
+
+.selo strong {
+    display: block;
+    color: #477bab;
+    font-size: 15px;
+}
+
+/* 3. SeÃ§Ãµes da pÃ¡gina institucional. */
+.secao {
+    padding: 85px 0;
+}
+
+.fundo-azul {
+    background: #f0f8fc;
+}
+
+.subtitulo {
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    font-weight: bold;
+    color: #477bab;
+    margin-bottom: 18px;
+}
+
+.titulo-central {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.titulo-central h2 {
+    margin-bottom: 18px;
+}
+
+.link-destaque {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.sobre-fotos {
+    position: relative;
+    height: 390px;
+}
+
+.foto-principal {
+    position: absolute;
+    left: 0;
+    top: 35px;
+    width: 65%;
+    height: 330px;
+    object-fit: cover;
+    border: 7px solid white;
+    border-radius: 14px;
+    transform: rotate(-3deg);
+    z-index: 1;
+}
+
+.foto-secundaria {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 37%;
+    height: 285px;
+    object-fit: cover;
+    border: 5px solid white;
+    border-radius: 14px;
+    transform: rotate(4deg);
+}
+
+.sobre-fotos span {
+    position: absolute;
+    bottom: 0;
+    right: 5px;
+    font-size: 13px;
+    background: white;
+    color: #477bab;
+    padding: 9px 16px;
+    border-radius: 30px;
+}
+
+.valores {
+    margin-top: 55px;
+}
+
+.valores article {
+    padding: 25px;
+    border-left: 3px solid #b4d9ec;
+}
+
+.valores h3 {
+    font-size: 21px;
+    color: #477bab;
+    margin-bottom: 12px;
+}
+
+.valores p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+.card-servico {
+    position: relative;
+    border: 1px solid #9fbdd3;
+    border-radius: 12px;
+    padding: 48px 26px 29px;
+}
+
+.icone-servico {
+    position: absolute;
+    top: -26px;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    border: 1px solid #9fbdd3;
+    background: white;
+    color: #477bab;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+}
+
+.card-servico h3 {
+    color: #477bab;
+    font-size: 22px;
+}
+
+.card-servico .subtitulo {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.card-servico p {
+    font-size: 16px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 255px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.galeria figcaption {
+    font-size: 13px;
+    color: #617380;
+    margin-top: 12px;
+}
+
+.produtos img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 23px;
+}
+
+.produtos h3 {
+    color: #477bab;
+}
+
+.depoimentos blockquote {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+}
+
+.depoimentos cite {
+    font-size: 13px;
+    color: #477bab;
+    font-style: normal;
+}
+
+.form-contato {
+    padding: 32px;
+    background: #f0f8fc;
+    border: 1px solid #e1edf5;
+    border-radius: 14px;
+}
+
+.form-contato .botao {
+    width: 100%;
+}
+
+address {
+    font-style: normal;
+    margin: 25px 0;
+    line-height: 1.9;
+    color: #477bab;
+}
+
+.rodape {
+    background: #f8fcff;
+    border-top: 1px solid #dce9f0;
+    padding-top: 35px;
+}
+
+.rodape .linha {
+    padding-bottom: 30px;
+}
+
+.rodape p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.rodape .linha > a:last-child {
+    font-size: 14px;
+}
+
+.rodape-final {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid #dce9f0;
+    padding: 20px 0;
+    font-size: 12px;
+    color: #617380;
+}
+
+/* 4. Login, formulÃ¡rios e tabelas do sistema. */
+.painel {
+    background: #f4f8fb;
+}
+
+.topo-painel {
+    background: white;
+    border-bottom: 1px solid #dce9f0;
+    padding: 23px 0;
+}
+
+.topo-painel .linha .linha {
+    font-size: 14px;
+}
+
+.menu-painel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    padding: 20px 0;
+}
+
+.menu-painel a {
+    padding: 8px 11px;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.menu-painel a:hover {
+    background: #e2eff8;
+    text-decoration: none;
+}
+
+.conteudo-painel {
+    padding: 15px 0 50px;
+}
+
+.conteudo-painel > h1 {
+    font-size: 32px;
+    letter-spacing: -1px;
+    margin-bottom: 22px;
+}
+
+.conteudo-painel h2 {
+    font-size: 24px;
+    letter-spacing: -0.5px;
+}
+
+.conteudo-painel h3 {
+    font-size: 18px;
+}
+
+.caixa {
+    background: white;
+    padding: 28px;
+    border: 1px solid #dce9f0;
+    border-radius: 11px;
+    margin-bottom: 25px;
+}
+
+.cartao-painel {
+    padding: 25px;
+    color: #293f50;
+}
+
+.cartao-painel strong {
+    display: block;
+    color: #477bab;
+    font-size: 35px;
+}
+
+.cartao-painel span {
+    font-size: 15px;
+}
+
+.cartao-painel:hover {
+    text-decoration: none;
+    border-color: #477bab;
+}
+
+.rolagem-tabela {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background: #f0f8fc;
+    color: #477bab;
+    padding: 13px;
+    white-space: nowrap;
+}
+
+td {
+    border-bottom: 1px solid #e6eef4;
+    padding: 13px;
+    vertical-align: top;
+}
+
+.acoes a {
+    display: block;
+    margin-bottom: 6px;
+    white-space: nowrap;
+}
+
+.registro {
+    padding: 20px 0;
+    border-bottom: 1px solid #dce9f0;
+}
+
+.registro p {
+    white-space: pre-wrap;
+}
+
+.resumo strong {
+    display: block;
+    color: #477bab;
+    font-size: 24px;
+}
+
+.resumo span {
+    font-size: 14px;
+}
+
+.estoque-baixo {
+    color: #923b32;
+    font-weight: bold;
+}
+
+.rodape-painel {
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    color: #617380;
+}
+
+.tela-login {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    background: #f0f8fc;
+}
+
+.caixa-login {
+    width: 440px;
+    max-width: 100%;
+    background: white;
+    padding: 36px;
+    border: 1px solid #dce9f0;
+    border-radius: 15px;
+}
+
+.caixa-login .marca {
+    margin-bottom: 35px;
+}
+
+.caixa-login h1 {
+    font-size: 30px;
+    letter-spacing: -1px;
+}
+
+.caixa-login .botao {
+    width: 100%;
+}
+
+.caixa-login > p:last-child {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+/* 5. AdaptaÃ§Ã£o para telas menores. */
+@media (max-width: 1050px) {
+    .navegacao > .botao {
+        display: none;
+    }
+
+    .navegacao nav {
+        gap: 15px;
+    }
+
+    .grade-dois {
+        gap: 35px;
+    }
+
+    h1 {
+        font-size: 47px;
+    }
+
+    h2 {
+        font-size: 31px;
+    }
+
+    .hero-imagem {
+        height: 560px;
+    }
+
+    .cachorro-capa {
+        height: 530px;
+    }
+
+    .grade-quatro {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 760px) {
+    .container {
+        width: 90%;
+    }
+
+    .barra-topo .linha {
+        justify-content: center;
+    }
+
+    .barra-topo .linha span:last-child {
+        display: none;
+    }
+
+    .navegacao {
+        flex-direction: column;
+        padding: 22px 0;
+        gap: 20px;
+    }
+
+    .navegacao nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 20px;
+    }
+
+    .grade-dois, .grade-tres {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .hero .grade-dois {
+        gap: 0;
+    }
+
+    .hero-texto {
+        padding: 42px 0 5px;
+    }
+
+    h1 {
+        font-size: 43px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .hero-imagem {
+        height: 415px;
+    }
+
+    .cachorro-capa {
+        height: 395px;
+        margin-top: 20px;
+    }
+
+    .forma-azul {
+        height: 270px;
+    }
+
+    .selo {
+        right: 0;
+        bottom: 25px;
+        font-size: 11px;
+        padding: 12px;
+    }
+
+    .selo strong {
+        font-size: 13px;
+    }
+
+    .secao {
+        padding: 55px 0;
+    }
+
+    .sobre-fotos {
+        height: 340px;
+    }
+
+    .foto-principal {
+        height: 290px;
+    }
+
+    .foto-secundaria {
+        height: 245px;
+    }
+
+    .valores {
+        gap: 22px;
+        margin-top: 35px;
+    }
+
+    .valores article {
+        padding: 10px 20px;
+    }
+
+    .card-servico {
+        margin-top: 25px;
+    }
+
+    .titulo-central {
+        margin-bottom: 30px;
+    }
+
+    .form-contato {
+        padding: 23px;
+    }
+
+    .rodape .linha {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .rodape-final {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .topo-painel .container {
+        align-items: flex-start;
+    }
+
+    .topo-painel .marca {
+        font-size: 21px;
+    }
+
+    .topo-painel .marca img {
+        width: 33px;
+        height: 33px;
+    }
+
+    .topo-painel .linha .linha {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 5px;
+        font-size: 13px;
+    }
+
+    .topo-painel .linha .linha > span {
+        display: none;
+    }
+
+    .menu-painel {
+        gap: 2px;
+    }
+
+    .menu-painel a {
+        padding: 7px 9px;
+    }
+
+    .conteudo-painel > h1 {
+        font-size: 28px;
+    }
+
+    .conteudo-painel .grade-tres {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .caixa {
+        padding: 21px;
+    }
+
+    .cartao-painel {
+        margin-bottom: 0;
+    }
+
+    .grade-quatro {
+        gap: 24px;
+    }
+
+    .resumo strong {
+        font-size: 20px;
+    }
+
+    .caixa-login {
+        padding: 28px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+}
+
+
+/* Botões pequenos das listas. */
+td form {
+    margin: 6px 0;
+}
+td button {
+    padding: 6px 10px;
+    border: 1px solid #477bab;
+    border-radius: 5px;
+    background: white;
+    color: #477bab;
+    cursor: pointer;
+}
+
+/* Fotos do cadastro, sem deformar a proporção do animal. */
+.foto-pet {
+    width: 220px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 12px 0;
+}
+.foto-pet.miniatura {
+    width: 90px;
+    height: 75px;
+    max-width: none;
+    margin: 0;
+}
