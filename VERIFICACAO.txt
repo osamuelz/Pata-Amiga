@@ -1,6 +1,6 @@
 VERIFICAÇÃO DOS REQUISITOS — CÓDIGO
 
-18 arquivos PHP passaram por php -l.
+20 arquivos PHP passaram por php -l.
 71 verificações HTTP/banco passaram com dados fictícios em banco isolado.
 
 OK - Página interna exige login
@@ -78,5 +78,51 @@ OK - Excluir pet sem vínculos remove sua fotografia
 O banco original não foi usado nos testes.
 Banco e fotografias de teste ficaram isolados dos dados reais.
 Hospedagem Docker/Render não foi testada.
-Inspeção visual da edição/listagem de pets em desktop e viewport de 390 pixels: fotos carregadas, campos acessíveis e sem transbordamento da página.
-Migração em cópia do banco existente: registros e senhas preservados, execução repetida sem erro e integridade SQLite OK.
+Não foi feita inspeção visual em navegador nesta etapa.
+
+ACESSO DOS TUTORES E EXEMPLOS
+42 verificacoes adicionais passaram:
+Banco novo nao recebe administrador com senha padrao
+Primeiro administrador protegido
+Tres tutores ficticios carregados
+Exemplos em pets
+Exemplos em veterinarios
+Exemplos em consultas
+Exemplos em prontuarios
+Exemplos em financeiro
+Exemplos em medicamentos
+Exemplos em movimentacoes
+Exemplos em mensagens
+Recarregar nao duplica exemplos
+Principal entra no painel
+Cadastro cria login vinculado sem privilegio principal
+Senha guardada como hash
+Email do principal nao e capturado por tutor e cadastro parcial e desfeito
+Novo tutor exige senha
+Tutor entra apos edicao que preserva senha
+Tutor acessa painel
+Tutor acessa tutores
+Tutor acessa pets
+Tutor acessa veterinarios
+Tutor acessa consultas
+Tutor acessa prontuarios
+Tutor acessa financeiro
+Tutor acessa estoque
+Menu Usuarios oculto ao tutor
+Tutor bloqueado no gerenciamento de usuarios: /admin/usuarios.php
+Tutor bloqueado no gerenciamento de usuarios: /admin/usuarios.php?id=1
+Tutor bloqueado no gerenciamento de usuarios: /admin/usuarios.php
+Tutor bloqueado no gerenciamento de usuarios: /admin/usuarios.php
+Nome email senha perfil e conta principal intactos apos ataques
+Tutor nao altera credenciais nem exclui conta de outro tutor
+Tutor altera seu proprio email e senha
+Tutor cadastra outro tutor com acesso operacional
+Login de tutor continua protegido por CSRF
+Principal ainda entra com sua senha original
+Principal ativa login de tutor antigo
+Excluir tutor sem vinculos exclui login junto
+Login excluido perde acesso
+Principal redefine senha de tutor ficticio
+Integridade e relacionamentos validos
+
+Migracao testada em copia do banco anterior: cadastros e hashes de senha preservados.
