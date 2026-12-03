@@ -1,0 +1,173 @@
+PATA AMIGA — PROJETO ENXUTO
+
+COMO ABRIR
+Execute INICIAR.bat e deixe a janela aberta.
+Site: http://localhost:8000
+Sistema: http://localhost:8000/admin/login.php
+Use sua conta existente. Se o banco estiver vazio, o próprio login permite
+cadastrar o primeiro administrador. Para encerrar o servidor, pressione Ctrl+C.
+
+COMO ESTUDAR
+Comece por admin/tutores.php. A página faz quatro coisas:
+1. Se recebeu um id pelo endereço, busca o cadastro para preencher o formulário.
+2. Se recebeu o botão excluir, apaga aquele cadastro.
+3. Se recebeu o formulário, cadastra ou edita os campos.
+4. Mostra o formulário e a lista de tutores em HTML.
+
+$nome é uma variável. = guarda um valor; == compara valores.
+$_POST recebe campos enviados pelo formulário.
+$_GET recebe informações do endereço, como tutores.php?id=2.
+isset confere se uma informação existe. if decide; else escolhe o outro caminho.
+echo mostra um valor. while repete as linhas de uma lista.
+array junta valores em uma variável. $registro['nome'] pega o campo nome.
+include carrega outro arquivo. __DIR__ indica a pasta do arquivo atual.
+
+BANCO DE DADOS
+$pdo é a conexão com o SQLite.
+INSERT cadastra. SELECT busca. UPDATE altera. DELETE apaga.
+prepare escreve o SQL com ? nos lugares dos dados.
+execute(array(...)) preenche os ? na mesma ordem.
+fetch pega uma linha. query executa uma busca escrita diretamente no código.
+JOIN junta tabelas, por exemplo para mostrar o tutor ao lado do nome do pet.
+try tenta executar. catch mostra uma mensagem quando o banco recusa a operação.
+header redireciona a página; exit encerra aquela execução.
+
+ARQUIVOS PHP — 18 NO TOTAL
+index.php: site público e recebimento do contato.
+router.php: endereços permitidos no servidor local.
+config/conexao.php: sessão, conexão, migração da coluna foto e função texto().
+config/validacao.php: leitura dos campos e verificação de datas.
+admin/verificar.php: exige login e busca o usuário atual.
+admin/cabecalho.php: cabeçalho e menu compartilhados.
+admin/rodape.php: final das páginas internas, compartilhado entre os módulos.
+admin/login.php: entrar, criar o primeiro administrador e sair.
+admin/painel.php: início do sistema e mensagens recebidas.
+admin/tutores.php: cadastro, edição e exclusão de tutores.
+admin/pets.php: cadastro, edição, exclusão, fotografia e histórico dos pets.
+admin/foto.php: exibe fotografias somente para usuários autenticados.
+admin/veterinarios.php: cadastro, edição e exclusão de veterinários.
+admin/consultas.php: agendamento, edição e cancelamento das consultas.
+admin/usuarios.php: cadastro, edição e exclusão da equipe.
+admin/prontuarios.php: registro dos atendimentos.
+admin/financeiro.php: receitas, despesas e registro de pagamento.
+admin/estoque.php: medicamentos, entradas, saídas e alerta de estoque baixo.
+
+OUTROS ARQUIVOS
+css/style.css: aparência. img/: imagens fixas do design.
+database/estrutura.sql: estrutura das tabelas.
+database/pata-amiga.sqlite: banco com os registros; faça backup desse arquivo.
+documentacao/: somente os dois desenhos, banco.svg e wireframe.svg.
+Dockerfile, render.yaml e hospedagem/: preparação para hospedar o projeto.
+Arquivos .htaccess e router.php organizam o acesso pelo servidor.
+
+SIMPLIFICAÇÕES DESTA VERSÃO
+Não há arquivos separados para cada botão nem funções próprias de cadastro.
+Os campos obrigatórios são conferidos no PHP e marcados no HTML.
+Datas, e-mails, valores e opções também são conferidos no servidor. A identificação dos formulários foi reunida na
+conexão, sem arquivos auxiliares separados.
+O banco mantém seus relacionamentos e regras. O login ainda confere a senha.
+password_hash protege a senha; password_verify confere a senha no acesso.
+texto() mostra os textos sem transformá-los em HTML.
+O estoque é somente de medicamentos. Pets recebem fotos JPG, PNG ou WebP de até 2 MB.
+As consultas recebem o tutor a partir do pet escolhido.
+Esta versão possui PHP organizado por etapas e campos em variáveis separadas.
+Os resultados das verificações desta reescrita ficam em VERIFICACAO.txt.
+
+DOCUMENTO DO PROFESSOR
+Fonte: https://docs.google.com/document/d/1TL-ThzEfSWOFrmHf3T1ZRcXAcgQbpmbY/edit
+O envio de fotos dos pets e as validações no PHP estão implementados.
+A versão mantém páginas procedurais para facilitar a leitura e o estudo.
+Use apenas dados fictícios, inclusive CPF, CRMV, contatos e prontuários.
+As mensagens são guardadas no banco, sem envio de e-mail.
+Os produtos e depoimentos da página pública são demonstrativos.
+
+ENTREGA DA EQUIPE
+Ainda faltam o link editável do Figma e as publicações no GitHub e no Render.
+wireframe.svg é uma base para importar e conferir no Figma.
+A equipe deve preencher os nomes dos oito integrantes, distribuir as tarefas
+de página pública e sistema e preparar a apresentação. Os arquivos locais não
+substituem os links e as atividades pedidos pelo professor.
+
+PREPARAÇÃO: FIGMA, GITHUB E RENDER
+
+FIGMA
+Crie um arquivo de design e importe documentacao/wireframe.svg.
+Confira a edição de formas e textos e organize os frames se necessário.
+Verifique a exigência de 100% editabilidade e compartilhe o arquivo com o professor.
+Registre o link. O SVG é uma base: ainda não existe link de arquivo Figma.
+
+GITHUB
+Crie o repositório de cada integrante ou os forks pedidos pelo professor.
+Envie os arquivos mantendo o .gitignore. Não envie banco preenchido, arquivos
+enviados anteriormente, credenciais ou backups. O banco nasce de database/estrutura.sql.
+Registre os links dos repositórios. Nada foi publicado remotamente nesta entrega.
+
+RENDER
+O Dockerfile usa PHP com Apache e SQLite. O render.yaml prepara um serviço com
+disco de 1 GB em /var/data. PATA_DADOS aponta o banco para essa pasta.
+Disco persistente exige plano pago: revise os valores atuais antes de criar.
+Nenhuma cobrança ou serviço pago foi criado aqui.
+
+1. Conecte seu repositório ao Render.
+2. Crie um Blueprint usando render.yaml e revise as opções antes de confirmar.
+3. Mantenha PATA_DADOS=/var/data e o disco montado nesse mesmo caminho.
+4. O Apache escuta em 8080, também declarado na configuração.
+5. Após publicar, abra a URL e crie o administrador antes de divulgar o site.
+6. Teste o banco também após reiniciar ou publicar uma nova versão.
+7. Registre a URL na apresentação.
+
+Sem disco, os arquivos locais do Render são temporários e o banco pode
+ser perdido após reinícios. Não remova o disco para usar o plano gratuito.
+Docker não está instalado nesta máquina: não foi possível construir/testar
+a imagem aqui. PHP e SQLite são testados pelo XAMPP. Valide a hospedagem na conta.
+
+Fontes oficiais consultadas:
+https://render.com/docs/language-support
+https://render.com/docs/disks
+https://render.com/docs/blueprint-spec
+
+COMO LER ESTA REESCRITA
+As telas usam PHP procedural: instruções executadas de cima para baixo.
+Não há framework, autoload, classes próprias, sistema genérico de CRUD ou JavaScript.
+Os arquivos de cadastro repetem a mesma sequência para facilitar o estudo:
+1. Definir as variáveis iniciais dos campos.
+2. Buscar o registro se a URL contiver um id para editar.
+3. Receber POST, executar INSERT/UPDATE/DELETE e voltar para a página.
+4. Consultar a lista e mostrar o HTML.
+
+Campos simples como $nome e $telefone preenchem o formulário.
+$registro é a linha buscada no banco; $registros é o resultado da listagem.
+O rodapé compartilhado termina o HTML aberto no cabeçalho.
+Os formulários mantêm o código de sessão para proteção contra envios indevidos.
+As senhas continuam protegidas com password_hash/password_verify.
+Os comandos SQL continuam usando prepare/execute para valores de formulários.
+A transação do estoque é necessária para salvar saldo e histórico juntos.
+Essas ferramentas prontas são necessárias mesmo em um projeto de PHP básico.
+
+ORDEM SUGERIDA PARA ESTUDAR
+config/conexao.php -> admin/verificar.php -> admin/login.php ->
+admin/tutores.php -> admin/pets.php -> admin/veterinarios.php ->
+admin/consultas.php -> admin/prontuarios.php -> admin/financeiro.php ->
+admin/estoque.php -> admin/usuarios.php -> admin/painel.php -> index.php.
+
+FOTOGRAFIAS E ATUALIZAÇÃO DO BANCO
+Ao abrir o sistema, bancos antigos recebem a coluna foto sem perder cadastros.
+As fotos são opcionais e podem ser enviadas ou substituídas no cadastro do pet.
+Escolha uma fotografia fictícia JPG, PNG ou WebP de até 2 MB e 6000 pixels por lado.
+Os arquivos ficam em database/fotos localmente ou em PATA_DADOS/fotos no Render.
+A exibição usa admin/foto.php?id=ID e exige login; não libera a pasta de dados.
+Faça backup do banco E da pasta fotos, juntos. Não publique esses dados no GitHub.
+A troca/exclusão de foto remove o arquivo anterior após a gravação do banco.
+Sem novo envio, a edição mantém a fotografia existente.
+
+VALIDAÇÃO NO SERVIDOR
+campo() recebe textos de POST, recusa arrays e remove espaços nas extremidades.
+Para senhas, campo('senha', false) preserva os espaços intencionais.
+dataValida() confere o formato ano-mês-dia e usa checkdate para dias reais.
+As telas conferem campos obrigatórios antes do INSERT/UPDATE.
+Fotos passam por verificação de tamanho e conteúdo real de imagem.
+CPF, telefone e CRMV devem ser fictícios; não há consulta a cadastros oficiais.
+
+ESCOPO DESTA ALTERAÇÃO
+As alterações de código não publicam no GitHub/Render e não criam link Figma.
+A organização da equipe e os links externos permanecem a cargo da equipe.

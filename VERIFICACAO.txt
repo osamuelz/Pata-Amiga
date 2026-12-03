@@ -1,0 +1,82 @@
+VERIFICAÇÃO DOS REQUISITOS — CÓDIGO
+
+18 arquivos PHP passaram por php -l.
+71 verificações HTTP/banco passaram com dados fictícios em banco isolado.
+
+OK - Página interna exige login
+OK - POST sem token é recusado
+OK - Roteador bloqueia download do banco
+OK - Contato público é salvo
+OK - Primeiro administrador é criado
+OK - Senha incorreta é recusada
+OK - Tela autenticada: painel
+OK - Tela autenticada: tutores
+OK - Tela autenticada: pets
+OK - Tela autenticada: veterinarios
+OK - Tela autenticada: consultas
+OK - Tela autenticada: prontuarios
+OK - Tela autenticada: financeiro
+OK - Tela autenticada: estoque
+OK - Tela autenticada: usuarios
+OK - Saída de texto escapa tags HTML
+OK - Tutor é editado
+OK - Veterinário cadastrado e editado
+OK - Pet cadastrado e editado
+OK - Formulário carrega valores da edição
+OK - Tutor vinculado não pode ser excluído
+OK - Consulta obtém tutor do pet e permite edição
+OK - Edição de consulta é renderizada
+OK - Prontuário aparece no histórico do pet
+OK - Cancelamento mantém consulta no banco
+OK - Pagamento e saldo financeiro corretos
+OK - Valor financeiro inválido é tratado sem gravação
+OK - Entrada e saída atualizam estoque
+OK - Alerta de estoque mínimo aparece
+OK - Saída excessiva desfaz saldo e histórico
+OK - Usuário novo exige senha
+OK - ID inexistente volta à lista: tutores
+OK - ID inexistente volta à lista: pets
+OK - ID inexistente volta à lista: veterinarios
+OK - ID inexistente volta à lista: consultas
+OK - ID inexistente volta à lista: usuarios
+OK - Atendente não gerencia usuários e senha foi mantida na edição
+OK - Logout encerra acesso ao painel
+OK - Exclusão sem vínculos: tutores
+OK - Exclusão sem vínculos: veterinarios
+OK - Exclusão sem vínculos: pets
+OK - Administrador exclui outro usuário
+OK - Recusa campos obrigatórios vazios: tutores
+OK - Recusa campos obrigatórios vazios: veterinarios
+OK - Recusa campos obrigatórios vazios: pets
+OK - Recusa campos obrigatórios vazios: consultas
+OK - Recusa campos obrigatórios vazios: financeiro
+OK - Recusa campos obrigatórios vazios: estoque
+OK - Recusa E-mail inválido
+OK - Recusa Nome malformado
+OK - Recusa Data impossível
+OK - Recusa Horário inválido
+OK - Recusa Consulta sem pet
+OK - Recusa Pet inexistente
+OK - Recusa Status inválido
+OK - Estoque recusa quantidade -2
+OK - Estoque recusa quantidade 0
+OK - Estoque recusa quantidade 1.5
+OK - Pet recusa peso -1
+OK - Pet recusa peso 1e309
+OK - Upload JPG com nome aleatório e armazenamento persistente
+OK - Fotografia é exibida pelo endpoint autenticado
+OK - Foto aparece no cadastro e na listagem
+OK - Editar sem upload mantém foto
+OK - Arquivo que não é imagem é recusado sem perder foto anterior
+OK - Arquivo acima de 2 MB é recusado
+OK - Substituir foto remove o arquivo anterior
+OK - Pasta privada de fotos bloqueada pelo roteador
+OK - Foto exige login
+OK - Exclusão impedida por histórico preserva foto e pet
+OK - Excluir pet sem vínculos remove sua fotografia
+
+O banco original não foi usado nos testes.
+Banco e fotografias de teste ficaram isolados dos dados reais.
+Hospedagem Docker/Render não foi testada.
+Inspeção visual da edição/listagem de pets em desktop e viewport de 390 pixels: fotos carregadas, campos acessíveis e sem transbordamento da página.
+Migração em cópia do banco existente: registros e senhas preservados, execução repetida sem erro e integridade SQLite OK.
