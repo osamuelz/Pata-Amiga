@@ -1,0 +1,7 @@
+.git
+database/*.sqlite*
+database/*.db
+database/fotos
+uploads
+*.log
+.env

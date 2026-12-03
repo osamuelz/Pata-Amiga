@@ -1,0 +1,17 @@
+# O disco persistente exige um serviço pago. Confira o custo antes de criar.
+services:
+  - type: web
+    name: pata-amiga
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: PATA_DADOS
+        value: /var/data
+      - key: PORT
+        value: 8080
+    disk:
+      name: pata-amiga-dados
+      mountPath: /var/data
+      sizeGB: 1
